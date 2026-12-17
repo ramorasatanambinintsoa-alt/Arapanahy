@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spiritualité & Métaphysique</title>
+<meta name="theme-color" content="#0B0820">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0820;--bg2:#150F33;--card:#1B1442;--line:#3A2D73;--tx:#EFE8F7;--mu:#B3A8CF;--ac:#D8A878;--ac2:#F0CFA3;--ok:#7FD1A0;--ko:#E88A8A;--on:#1A1030}
+[data-theme=light]{--bg:#F7F3FB;--bg2:#EDE6F7;--card:#FFFFFF;--line:#D6C9EC;--tx:#1E1540;--mu:#5E5483;--ac:#8A5A2B;--ac2:#6B3FA0;--ok:#1E7D4B;--ko:#B13A3A;--on:#FFFFFF}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:radial-gradient(120% 60% at 50% 0,var(--bg2),var(--bg) 70%) fixed;color:var(--tx);font:400 16px/1.6 "Nunito Sans",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.15}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .brand{flex:1;display:flex;align-items:center;gap:10px;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.1rem;color:var(--ac2)}
+header img{width:34px;height:34px;border-radius:8px;object-fit:cover}
+.ib{background:none;border:1px solid var(--line);color:var(--tx);border-radius:10px;min-width:40px;height:40px;font:600 .85rem "Nunito Sans";cursor:pointer}
+main{max-width:720px;margin:0 auto;padding:18px 16px 110px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:space-around;background:var(--bg);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0))}
+nav button{flex:1;background:none;border:0;color:var(--mu);font:600 .72rem "Nunito Sans";padding:6px 2px;cursor:pointer;display:grid;gap:2px;justify-items:center}
+nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7}
+nav button.on{color:var(--ac2)}
+button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.hero{text-align:center;padding:14px 0 22px}
+.geo{width:190px;height:190px;margin:0 auto 6px;position:relative}
+.geo svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 90s linear infinite}
+.geo img{position:absolute;inset:34px;width:122px;height:122px;object-fit:contain;border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.geo svg,.ring{animation:none!important}}
+.hero h1{font-size:clamp(2rem,9vw,3rem);color:var(--ac2);letter-spacing:.01em}
+.hero p{color:var(--mu);max-width:34ch;margin:10px auto}
+.by{font-size:.92rem;color:var(--ac)}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 20px;font:700 .95rem "Nunito Sans";cursor:pointer;background:linear-gradient(135deg,var(--ac2),var(--ac));color:var(--on)}
+.btn.g{background:none;border:1px solid var(--line);color:var(--tx)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.card h3{font-size:1.3rem;margin-bottom:4px}
+.mu{color:var(--mu);font-size:.92rem}
+.q{font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-style:italic;color:var(--ac2)}
+.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.mod{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;color:var(--tx);cursor:pointer;font:inherit}
+.mod .n{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--ac);display:grid;place-items:center;font:700 1.1rem "Cormorant Garamond";color:var(--ac2)}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:20px;padding:1px 10px;color:var(--mu);margin-top:6px}
+.lesson h2{font-size:1.9rem;margin:6px 0 12px}
+.lesson p{margin:0 0 14px;max-width:62ch}
+.ex{border-left:3px solid var(--ac);padding:4px 0 4px 14px;margin:18px 0}
+.opt{display:block;width:100%;text-align:left;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);color:var(--ok)}.opt.ko{border-color:var(--ko);color:var(--ko)}
+.back{background:none;border:0;color:var(--ac);font:700 .9rem "Nunito Sans";cursor:pointer;padding:0 0 8px}
+.tm{text-align:center;padding:10px 0}
+.ring{width:190px;height:190px;border-radius:50%;margin:10px auto;border:2px solid var(--ac);display:grid;place-items:center;box-shadow:0 0 40px color-mix(in srgb,var(--ac) 35%,transparent);animation:br 8s ease-in-out infinite;animation-play-state:paused}
+.ring.run{animation-play-state:running}
+@keyframes br{50%{transform:scale(1.12)}}
+.ring b{font:700 2.6rem "Cormorant Garamond",serif;color:var(--ac2)}
+.chip{border:1px solid var(--line);background:none;color:var(--tx);border-radius:20px;padding:6px 14px;margin:3px;font:600 .85rem "Nunito Sans";cursor:pointer}
+.chip.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+textarea{width:100%;min-height:96px;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
+h2.pg{font-size:2rem;margin-bottom:6px}
+.x{float:right;background:none;border:0;color:var(--mu);cursor:pointer;font-size:1.1rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="logo.png" alt="Logo RANTO" onerror="this.style.display='none'"><span id="ttl">Spiritualité & Métaphysique</span></div>
+  <button class="ib" data-a="lang" id="lb" aria-label="Langue / Fiteny">MG</button>
+  <button class="ib" data-a="theme" id="tb" aria-label="Thème">☾</button>
+</header>
+<main id="m"></main>
+<nav id="nv"></nav>
+
+<script>
+const $=s=>document.querySelector(s);
+const D={lang:"fr",theme:"dark",fav:[],done:[],dreams:[],sess:[]};
+let S=Object.assign({},D),V={view:"home",mod:1,les:0},Q={};
+try{S=Object.assign({},D,JSON.parse(localStorage.getItem("sm")||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem("sm",JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const t=o=>o[S.lang];
+
+const U={
+ nav:{home:{fr:"Accueil",mg:"Fandraisana"},courses:{fr:"Cours",mg:"Fampianarana"},meditate:{fr:"Méditation",mg:"Fisaintsainana"},journal:{fr:"Journal",mg:"Gazety"},about:{fr:"À propos",mg:"Momba"}},
+ tag:{fr:"Explorez la conscience, découvrez votre monde intérieur et approfondissez les mystères de l'existence.",mg:"Hojereo ny fieritreretana, hotsidihinao ny tontolo anatinao ary halalinina ny miafina momba ny fisiana."},
+ by:{fr:"Réalisé par",mg:"Novolavolain'i"},
+ start:{fr:"Commencer mon apprentissage",mg:"Atombohy ny fianarana"},
+ explore:{fr:"Explorer les formations",mg:"Jereo ny fampianarana"},
+ med:{fr:"Méditation",mg:"Fisaintsainana"},
+ prog:{fr:"Ma progression",mg:"Ny fandrosoako"},
+ lessons:{fr:"leçons terminées",mg:"lesona vita"},
+ qd:{fr:"Citation du jour",mg:"Ohabolana andron'ny"},
+ soon:{fr:"Bientôt disponible",mg:"Ho avy tsy ho ela"},
+ avail:{fr:"leçons",mg:"lesona"},
+ back:{fr:"← Retour",mg:"← Miverina"},
+ fav:{fr:"Ajouter aux favoris",mg:"Ampidirina amin'ny tiana"},
+ faved:{fr:"Dans mes favoris ★",mg:"Ao amin'ny tiana ★"},
+ sum:{fr:"Résumé",mg:"Fintina"},
+ quiz:{fr:"Question de compréhension",mg:"Fanontaniana fanamarinana"},
+ right:{fr:"Bonne réponse. Leçon validée.",mg:"Marina. Voamarina ny lesona."},
+ wrong:{fr:"Pas tout à fait. Relisez la leçon et réessayez.",mg:"Tsy dia marina. Vakio indray ny lesona dia andramo."},
+ ex:{fr:"Exercice",mg:"Fanazaran-tena"},
+ min:{fr:"min",mg:"min"},
+ go:{fr:"Démarrer",mg:"Atombohy"},pause:{fr:"Pause",mg:"Ajanony"},reset:{fr:"Réinitialiser",mg:"Averina"},
+ snd:{fr:"Ambiance sonore",mg:"Feo mampitony"},
+ sessions:{fr:"séances terminées",mg:"fotoana vita"},
+ medt:{fr:"Minuteur de méditation",mg:"Minitera fisaintsainana"},
+ medh:{fr:"Asseyez-vous, dos droit. Suivez le rythme du cercle : inspirez en grandissant, expirez en rétrécissant.",mg:"Mipetraha, mahitsy ny lamosina. Araho ny hetsik'ny faribolana: mifoka rehefa mitombo, mivoaka rehefa mihena."},
+ dj:{fr:"Journal des rêves",mg:"Gazetin'ny nofy"},
+ djh:{fr:"Notez votre rêve dès le réveil, avec les détails dont vous vous souvenez.",mg:"Soraty avy hatrany rehefa nifoha ny nofinao, miaraka amin'ny antsipiriany tsaroanao."},
+ add:{fr:"Enregistrer le rêve",mg:"Tahirizo ny nofy"},
+ ph:{fr:"J'ai rêvé que…",mg:"Nanofy aho fa…"},
+ favs:{fr:"Mes leçons favorites",mg:"Ny lesona tiako"},
+ none:{fr:"Rien pour l'instant.",mg:"Mbola tsy misy."},
+ abt:{fr:"À propos du réalisateur",mg:"Momba ny mpamorona"},
+ role:{fr:"Réalisateur et créateur de l'application Spiritualité & Métaphysique.",mg:"Mpamorona sy mpanao ny application Spiritualité & Métaphysique."},
+ abt2:{fr:"Cette application est un projet éducatif et culturel destiné à rendre accessibles les connaissances sur la spiritualité, la métaphysique, la conscience, la méditation et les grandes traditions philosophiques.",mg:"Ity application ity dia tetikasa fanabeazana sy kolontsaina natao hampisokatra ny fahalalana momba ny fiainana ara-panahy, ny métaphysique, ny fieritreretana, ny fisaintsainana ary ny finoana sy filozofia lehibe."},
+ note:{fr:"Les expériences (voyage astral, vies antérieures…) sont présentées comme des croyances et des témoignages, non comme des faits scientifiquement établis. Cette application ne remplace pas un avis médical ou psychologique.",mg:"Ny traikefa (dia astral, fiainana teo aloha…) dia aseho ho finoana sy fijoroana vavolombelona, tsy ho zava-misy voaporofo ara-tsiansa. Tsy misolo ny torohevitry ny dokotera na mpitsabo saina ity application ity."},
+ rst:{fr:"Effacer mes données",mg:"Fafana ny angon-draharahako"},
+ cred:{fr:"Logo : RANTO Creative Studio · Version 1.0",mg:"Logo: RANTO Creative Studio · Version 1.0"}
+};
+
+const QUOTES=[
+ {fr:"« Connais-toi toi-même. » — Inscription du temple de Delphes",mg:"« Fantaro ny tenanao. » — Soratra tao amin'ny tempolin'i Delphes"},
+ {fr:"« Une vie sans examen ne vaut pas d'être vécue. » — Socrate",mg:"« Tsy sendra ny hiaina ny fiainana tsy diniho. » — Socrate"},
+ {fr:"« Le voyage de mille lieues commence par un pas. » — Lao-tseu",mg:"« Ny dia arivo kilaometatra dia atomboka amin'ny dingana iray. » — Lao-tseu"}
+];
+
+const MODS=[
+{id:1,t:{fr:"La spiritualité",mg:"Ny fiainana ara-panahy"},d:{fr:"Sens de la vie, conscience, paix intérieure.",mg:"Dikan'ny fiainana, fieritreretana, fiadanam-po."},ls:[
+ {t:{fr:"Qu'est-ce que la spiritualité ?",mg:"Inona no atao hoe fiainana ara-panahy?"},
+  p:{fr:["La spiritualité est la recherche d'un sens, d'une profondeur et d'un lien avec quelque chose de plus grand que soi : la nature, l'humanité, le divin ou sa propre conscience. Elle peut exister avec ou sans religion.","Contrairement à la religion, qui repose sur une communauté, des rites et une doctrine, la démarche spirituelle est d'abord personnelle et intérieure. Beaucoup de personnes pratiquent les deux."],
+     mg:["Ny fiainana ara-panahy dia ny fikatsahana dikany sy halalina ary fifandraisana amin'ny zavatra lehibe noho ny tena: ny natiora, ny maha-olona, ny Andriamanitra na ny fieritreretan'ny tena. Mety misy na tsy misy fivavahana izany."," Tsy mitovy amin'ny fivavahana, izay miorina amin'ny vondrom-pinoana, fombafomba ary fampianarana, ny dia ara-panahy dia manomboka amin'ny tena sy ny anatiny. Betsaka no manaraka ireo roa ireo."]},
+  ex:{fr:"Notez trois moments de votre vie où vous avez ressenti du sens ou de la paix. Qu'avaient-ils en commun ?",mg:"Soraty ireo fotoana telo tamin'ny fiainanao nahatsapanao hevitra na fiadanana. Inona no iraisan'izy ireo?"},
+  s:{fr:"La spiritualité est une quête personnelle de sens, distincte de la religion mais compatible avec elle.",mg:"Ny fiainana ara-panahy dia fikatsahana hevitra manokana, tsy mitovy amin'ny fivavahana nefa mety miara-mandeha aminy."},
+  q:{fr:["La spiritualité est avant tout…","Une démarche personnelle de recherche de sens","Une obligation religieuse","Une science exacte"],mg:["Ny fiainana ara-panahy dia indrindra ny…","Dia manokana mikatsaka dikany","Adidy ara-pivavahana","Siansa marina tanteraka"]}},
+ {t:{fr:"Conscience et éveil spirituel",mg:"Fieritreretana sy éveil ara-panahy"},
+  p:{fr:["La conscience est la capacité de percevoir ce que l'on vit : pensées, émotions, sensations. L'éveil spirituel désigne, dans plusieurs traditions, le moment où l'on observe ses pensées au lieu de s'y identifier entièrement.","Ce n'est ni un état magique ni un état définitif : c'est une attention qui se cultive par la pratique (méditation, silence, observation de soi). La science étudie la conscience mais n'en donne pas de définition unique."],
+     mg:["Ny fieritreretana dia ny fahaizana mahatsikaritra ny zavatra iainana: eritreritra, fihetseham-po, fahatsapana. Ny éveil spirituel, araka ny fomban-drazana maro, dia ny fotoana mandinihana ny eritreritra fa tsy manaraka azy tanteraka.","Tsy fahagagana na toe-javatra maharitra mandrakizay izany: fiheverana ampiofanina amin'ny fampiharana (fisaintsainana, fahanginana, fandinihana ny tena). Mianatra ny fieritreretana ny siansa nefa tsy mbola manana famaritana tokana."]},
+  ex:{fr:"Pendant 2 minutes, observez vos pensées comme des nuages qui passent, sans les suivre.",mg:"Mandritra ny 2 minitra, jereo ny eritreritrao toy ny rahona mandalo, tsy arahina."},
+  s:{fr:"L'éveil est une attention que l'on entraîne, pas un événement miraculeux.",mg:"Ny éveil dia fiheverana ampiofanina, fa tsy fisehoan-javatra mahagaga."},
+  q:{fr:["Dans ce cours, l'éveil se cultive surtout par…","La pratique régulière de l'attention","Un unique événement miraculeux","La lecture sans pratique"],mg:["Amin'ity lesona ity, ny éveil dia mitombo indrindra amin'ny…","Fampiharana tsy tapaka ny fiheverana","Fisehoan-javatra mahagaga tokana","Famakiana tsy misy fampiharana"]}},
+ {t:{fr:"Paix intérieure et connaissance de soi",mg:"Fiadanam-po sy fahalalana ny tena"},
+  p:{fr:["La paix intérieure naît moins de l'absence de problèmes que de la façon dont on s'y relie. La maxime « Connais-toi toi-même », associée au temple de Delphes, résume cette quête : mieux se connaître pour mieux choisir.","Quelques outils simples : respiration lente, journal, gratitude, silence quotidien. Si une détresse persiste, la spiritualité ne remplace pas l'aide d'un professionnel de santé."],
+     mg:["Ny fiadanam-po dia tsy avy amin'ny tsy fisian'ny olana fa amin'ny fomba fifandraisantsika aminy. Ny ohabolana « Fantaro ny tenanao », mifandray amin'ny tempolin'i Delphes, dia mamintina izany: fantaro tsara ny tena mba hifidy tsara.","Fitaovana tsotra: fifohana tsikelikely, gazety, fisaorana, fahanginana isan'andro. Raha mitohy ny fahoriana, tsy misolo ny fanampian'ny mpitsabo ny fiainana ara-panahy."]},
+  ex:{fr:"Chaque soir, écrivez une chose que vous avez apprise sur vous aujourd'hui.",mg:"Isan'alina, soraty zavatra iray nianaranao momba ny tenanao androany."},
+  s:{fr:"La paix intérieure se construit par la connaissance de soi et des pratiques simples et régulières.",mg:"Ny fiadanam-po dia atsangana amin'ny fahalalana ny tena sy fampiharana tsotra tsy tapaka."},
+  q:{fr:["La maxime associée à Delphes est…","Connais-toi toi-même","Possède toujours plus","Évite le silence"],mg:["Ny ohabolana mifandray amin'i Delphes dia…","Fantaro ny tenanao","Mihazova hanana bebe kokoa","Ialao ny fahanginana"]}}
+]},
+{id:2,t:{fr:"La méditation",mg:"Ny fisaintsainana"},d:{fr:"Pleine conscience, respiration, séances guidées.",mg:"Fiheverana, fifohana, fotoana mitarika."},ls:[
+ {t:{fr:"Qu'est-ce que la méditation ?",mg:"Inona no atao hoe fisaintsainana?"},
+  p:{fr:["La méditation est un entraînement de l'attention. On choisit un point d'ancrage (le souffle, un son, une phrase) et on y revient chaque fois que l'esprit s'égare. On la trouve dans de nombreuses traditions : bouddhisme, hindouisme, taoïsme, christianisme contemplatif.","Les études montrent des effets modestes mais réels sur le stress et l'attention. Méditer ne consiste pas à « vider son esprit » : on apprend à remarquer qu'on s'est distrait, sans se juger."],
+     mg:["Ny fisaintsainana dia fanazarana ny fiheverana. Misafidy toerana iray hifantohana isika (ny fofonaina, feo, andian-teny) ary miverina eo isaky ny mivezivezy ny saina. Hita ao amin'ny fomban-drazana maro izy: bodisma, hindoisma, taoisma, kristianisma mangina.","Ny fikarohana dia mampiseho vokany madinika nefa tena misy amin'ny adin-tsaina sy ny fiheverana. Tsy midika hoe « manala ny eritreritra rehetra » ny misaintsaina: mianatra mahatsikaritra isika fa niala tsy nahy ny saina, nefa tsy mitsara ny tena."]},
+  ex:{fr:"Asseyez-vous 3 minutes et comptez 10 respirations. Si vous vous perdez, recommencez à 1.",mg:"Mipetraha 3 minitra ary isao ny fofonaina 10. Raha very ianao, atombohy amin'ny 1 indray."},
+  s:{fr:"Méditer, c'est s'entraîner à revenir à son point d'ancrage avec bienveillance.",mg:"Ny misaintsaina dia mianatra miverina amin'ny toerana fifantohana amim-pahalemem-panahy."},
+  q:{fr:["Le but de la méditation est…","Revenir à son point d'ancrage sans se juger","Ne plus jamais penser","Obtenir des pouvoirs"],mg:["Ny tanjon'ny fisaintsainana dia ny…","Miverina amin'ny toerana fifantohana tsy mitsara ny tena","Tsy hieritreritra intsony","Mahazo hery miafina"]}},
+ {t:{fr:"Méditation sur la respiration",mg:"Fisaintsainana amin'ny fofonaina"},
+  p:{fr:["Installez-vous le dos droit, les mains posées. Portez l'attention sur la sensation de l'air qui entre et sort par les narines ou au niveau du ventre. Ne contrôlez pas la respiration : observez-la.","Pour les débutants : 5 minutes par jour pendant 7 jours, puis 10 minutes pendant 21 jours, puis 20 minutes. La régularité compte plus que la durée. En cas de malaise, arrêtez et reprenez doucement."],
+     mg:["Mipetraha mahitsy ny lamosina, apetrakao ny tanana. Ampifantohy ny saina amin'ny fahatsapana ny rivotra miditra sy mivoaka amin'ny hatoka na ny kibo. Aza fehezina ny fofonaina: jereo fotsiny.","Ho an'ny vao manomboka: 5 minitra isan'andro mandritra ny 7 andro, avy eo 10 minitra mandritra ny 21 andro, ary 20 minitra. Lehibe noho ny faharetana ny fitoviana isan'andro. Raha tsy mahazo aina, mijanona ary miverena moramora."]},
+  ex:{fr:"Pendant 5 minutes, dites mentalement « j'inspire » et « j'expire » à chaque respiration.",mg:"Mandritra ny 5 minitra, ilazao anaty « mifoka aho » sy « mivoaka aho » isaky ny fofonaina."},
+  s:{fr:"La respiration est un point d'ancrage simple et toujours disponible ; la régularité fait progresser.",mg:"Ny fofonaina dia toerana fifantohana tsotra sy misy foana; ny fitoviana no mampandroso."},
+  q:{fr:["Pour progresser, le plus important est…","La régularité","Des séances très longues mais rares","Forcer la respiration"],mg:["Mba hampandroso, ny zava-dehibe indrindra dia…","Ny fitoviana isan'andro","Fotoana lava be nefa vitsy","Manery ny fofonaina"]}},
+ {t:{fr:"La pleine conscience au quotidien",mg:"Ny fiheverana amin'ny fiainana andavanandro"},
+  p:{fr:["La pleine conscience consiste à porter une attention volontaire au moment présent, sans jugement. Elle s'applique à tout : manger, marcher, écouter, laver la vaisselle.","Exemple : en buvant un thé, remarquez la chaleur, l'odeur, le goût. Quand l'esprit part, revenez simplement à la tasse. Chaque retour est un entraînement de l'attention."],
+     mg:["Ny fiheverana (pleine conscience) dia ny mampifantoka ny saina an-tsitrapo amin'ny fotoana ankehitriny, tsy misy fitsarana. Azo ampiharina amin'ny zavatra rehetra: mihinana, mandeha, mihaino, manasa vilany.","Ohatra: rehefa misotro dite, tsikaritrao ny hafanana, ny fofona, ny tsiro. Rehefa mivezivezy ny saina, miverena fotsiny amin'ny kapoaka. Fanazarana ny fiheverana ny fiverenana tsirairay."]},
+  ex:{fr:"Choisissez une activité quotidienne (se brosser les dents, marcher) et faites-la aujourd'hui avec toute votre attention.",mg:"Misafidiya hetsika andavanandro (manasa nify, mandeha) ary ataovy androany amin'ny fiheverana feno."},
+  s:{fr:"La pleine conscience n'est pas réservée à la méditation assise : elle se pratique à chaque instant.",mg:"Tsy ho an'ny fisaintsainana mipetraka ihany ny fiheverana: azo ampiharina isaky ny fotoana."},
+  q:{fr:["La pleine conscience se pratique…","À tout moment, même en marchant ou en mangeant","Seulement assis, les yeux fermés","Seulement le soir"],mg:["Ny fiheverana dia azo ampiharina…","Amin'ny fotoana rehetra, na mandeha na mihinana","Rehefa mipetraka sy mikatona maso ihany","Amin'ny alina ihany"]}}
+]},
+{id:3,t:{fr:"Voyage astral",mg:"Ny dia astral"},d:{fr:"Croyances, états de conscience, regard scientifique.",mg:"Finoana, toe-javatra ara-pieritreretana, fijerin'ny siansa."},ls:[
+ {t:{fr:"Définition et histoire du voyage astral",mg:"Famaritana sy tantaran'ny dia astral"},
+  p:{fr:["Le voyage astral (ou projection astrale) désigne l'expérience rapportée d'une « sortie du corps » : on a l'impression de se détacher de son corps physique et de s'observer de l'extérieur. L'idée d'un corps subtil existe depuis l'Antiquité (Égypte, Inde, Platon) et a été popularisée par la théosophie au XIXe siècle.","Aucune preuve scientifique ne démontre qu'une conscience quitte le corps. Pour la science, ces expériences relèvent de phénomènes cérébraux (perception du corps, sommeil, imagination). Pour beaucoup de personnes, elles restent pourtant une expérience intérieure marquante : ce cours les présente comme des croyances et des témoignages."],
+     mg:["Ny dia astral (na projection astrale) dia traikefa tantaraina fa « mivoaka ny vatana »: mahatsapa ny olona fa misaraka amin'ny vatany ary mijery ny tenany avy any ivelany. Efa nisy hatramin'ny fahiny (Ejipta, India, Platon) ny hevitra momba ny vatana malefaka, ary nalaza tamin'ny taonjato faha-19 tamin'ny teozofia.","Tsy misy porofo ara-tsiansa mampiseho fa misy fieritreretana mivoaka ny vatana. Araka ny siansa, zava-misy ao amin'ny ati-doha ireny traikefa ireny (fahatsapana ny vatana, torimaso, sary an-tsaina). Ho an'ny olona maro anefa, traikefa lalina ao anatiny izany: ao amin'ity lesona ity dia aseho ho finoana sy fijoroana vavolombelona."]},
+  ex:{fr:"Notez une expérience de flottement ou un rêve marquant, en décrivant seulement ce que vous avez ressenti, sans l'interpréter.",mg:"Soraty traikefa nahatsapanao toy ny mitsinkafona na nofy tsy hay hadino, tantaro fotsiny ny tsapanao, tsy mandika."},
+  s:{fr:"Le voyage astral est une croyance ancienne et une expérience rapportée, non démontrée scientifiquement.",mg:"Ny dia astral dia finoana taloha sy traikefa tantaraina, tsy voaporofo ara-tsiansa."},
+  q:{fr:["Comment ce cours présente-t-il le voyage astral ?","Comme une croyance et une expérience rapportée, non prouvée scientifiquement","Comme un fait scientifique établi","Comme une technique sans aucun risque"],mg:["Ahoana no fanehoan'ity lesona ity ny dia astral?","Ho finoana sy traikefa tantaraina, tsy voaporofo ara-tsiansa","Ho zava-misy voaporofo ara-tsiansa","Ho teknika tsy misy loza mihitsy"]}},
+ {t:{fr:"Rêve, rêve lucide et états de conscience",mg:"Nofy, nofy mazava saina ary toe-javatra ara-pieritreretana"},
+  p:{fr:["Dans un rêve ordinaire, on ne sait pas qu'on rêve. Dans un rêve lucide, on en a conscience. L'expérience de sortie du corps, elle, est décrite comme la perception d'être hors de son corps, souvent à l'endormissement.","La phase hypnagogique est le passage de l'éveil au sommeil : images, vibrations, impression de chute. La paralysie du sommeil est un blocage temporaire des muscles à l'endormissement ou au réveil ; fréquente et passagère, elle peut effrayer. Si elle devient régulière ou angoissante, parlez-en à un médecin."],
+     mg:["Amin'ny nofy mahazatra, tsy fantatra fa nofy izany. Amin'ny nofy mazava saina, fantatra fa nofy izany. Ny traikefa « mivoaka ny vatana » kosa dia faritana ho fahatsapana fa ivelan'ny vatana, matetika rehefa efa ho torimaso.","Ny dingana hypnagogique dia ny fandalovana avy amin'ny fahatsiarovana mankany amin'ny torimaso: sary, hovitrovitra, fahatsapana toy ny latsaka. Ny paralysie du sommeil dia fahatapahan'ny hozatra vetivety rehefa torimaso na rehefa mifoha; matetika sady mandalo, nefa mety hampatahotra. Raha miverimberina na mampiahiahy, lazao amin'ny dokotera."]},
+  ex:{fr:"Avant de dormir, écrivez l'intention « demain, je note mes rêves » et gardez un carnet près du lit.",mg:"Alohan'ny matory, soraty ny fikasana « rahampitso, hosoratako ny nofiko » ary apetraho eo akaikin'ny fandriana ny kahie."},
+  s:{fr:"Rêve, rêve lucide et sortie du corps sont des expériences différentes ; la phase hypnagogique et la paralysie du sommeil sont des phénomènes connus du sommeil.",mg:"Samy hafa ny nofy, ny nofy mazava saina ary ny fivoahana amin'ny vatana; ny hypnagogique sy ny paralysie du sommeil dia toe-javatra fantatra amin'ny torimaso."},
+  q:{fr:["La paralysie du sommeil est…","Fréquente et passagère","Toujours le signe d'une sortie astrale","Toujours dangereuse"],mg:["Ny paralysie du sommeil dia…","Matetika sady mandalo","Famantarana dia astral foana","Mampidi-doza foana"]}},
+ {t:{fr:"Relaxation, visualisation et sécurité",mg:"Fampitoniana, sary an-tsaina ary fiarovana"},
+  p:{fr:["Les pratiques associées au voyage astral reposent surtout sur la relaxation profonde : détendre le corps partie par partie, respirer lentement, puis visualiser. Ce sont d'excellents outils de détente, quelle que soit votre croyance.","Sécurité : ne sacrifiez pas votre sommeil ; pratiquez plutôt en journée ou en début de soirée ; arrêtez en cas d'anxiété, de confusion ou d'insomnie et parlez-en à un professionnel. Tenez un journal : date, état, ressenti, sans interpréter."],
+     mg:["Ny fanao mifandray amin'ny dia astral dia miorina indrindra amin'ny fampitoniana lalina: manalefaka ny vatana tsikelikely, mifoka moramora, avy eo mihevitra sary an-tsaina. Fitaovana tsara hampitony izany, na inona na inona finoanao.","Fiarovana: aza atao ho sorona ny torimasonao; ataovy aloha amin'ny maraina na ny hariva; atsaharo raha misy ahiahy, fikorontanana na tsy fahatorana, ary lazao amin'ny mpahay manam-pahaizana. Mitazona gazety: daty, toe-po, fahatsapana, tsy mandika."]},
+  ex:{fr:"Pendant 10 minutes, contractez puis relâchez successivement les pieds, les jambes, le ventre, les mains et le visage.",mg:"Mandritra ny 10 minitra, ampitaino dia alefaso ny faladia, ny tongotra, ny kibo, ny tanana ary ny tava, tsirairay."},
+  s:{fr:"La relaxation est utile en soi ; la sécurité et le sommeil passent avant toute pratique.",mg:"Mahasoa ny fampitoniana tsy miankina; aloha ny fiarovana sy ny torimaso noho ny fanao rehetra."},
+  q:{fr:["Si une pratique provoque anxiété ou insomnie, il faut…","L'arrêter et en parler à un professionnel","Insister davantage","Dormir moins"],mg:["Raha mampisy ahiahy na tsy fahatorana ny fanao dia tokony…","Atsahatra ary lazaina amin'ny manam-pahaizana","Ampitomboina","Atory tsy ampy"]}}
+]},
+{id:4,t:{fr:"Les rêves lucides",mg:"Ny nofy mazava saina"},d:{fr:"Phases du sommeil, MILD, WBTB, WILD.",mg:"Dingan'ny torimaso, MILD, WBTB, WILD."},ls:[{"t": {"fr": "Reconnaître et provoquer un rêve lucide", "mg": "Mahafantatra sy mampisy nofy mazava saina"}, "p": {"fr": ["Le sommeil alterne des cycles d'environ 90 minutes ; les rêves les plus vifs surviennent surtout en sommeil paradoxal (REM), plus long en fin de nuit. Le rêve lucide est un rêve dont on a conscience, étudié en laboratoire depuis les années 1980.", "Trois techniques classiques : les tests de réalité (se demander plusieurs fois par jour « suis-je en train de rêver ? »), MILD (répéter l'intention de reconnaître le rêve en s'endormant) et WBTB (se réveiller après 5 à 6 heures, rester éveillé un moment, puis se recoucher). Notez vos rêves chaque matin. Ne pratiquez pas WBTB si cela perturbe votre sommeil."], "mg": ["Mifandimby isaky ny 90 minitra eo ho eo ny tsingerin'ny torimaso; ny nofy mazava indrindra dia mitranga ao amin'ny torimaso paradoxal (REM), izay lava kokoa amin'ny faran'ny alina. Ny nofy mazava saina dia nofy fantatra fa nofy, ary nodinihin'ny laboratoara hatramin'ny taona 1980.", "Teknika telo fototra: ny fitsapana ny zava-misy (manontany ny tena imbetsaka isan'andro hoe « manofy ve aho? »), MILD (mamerina ny fikasana hahafantatra ny nofy rehefa hatory) ary WBTB (mifoha aorian'ny 5 ka hatramin'ny 6 ora, mitoetra mifoha kelikely, avy eo matory indray). Soraty isa-maraina ny nofinao. Aza ataonao ny WBTB raha manelingelina ny torimasonao."]}, "ex": {"fr": "Ce soir, répétez trois fois « je reconnaîtrai que je rêve » en vous endormant, et notez demain matin tout ce dont vous vous souvenez.", "mg": "Anio alina, averina in-telo hoe « hahafantatra aho fa manofy » rehefa hatory, ary rahampitso soraty izay rehetra tsaroanao."}, "s": {"fr": "Le rêve lucide s'entraîne par la mémoire des rêves, les tests de réalité, MILD et WBTB, sans nuire au sommeil.", "mg": "Ny nofy mazava saina dia ampiofanina amin'ny fitadidiana ny nofy, ny fitsapana ny zava-misy, ny MILD ary ny WBTB, tsy manimba ny torimaso."}, "q": {"fr": ["Les rêves les plus vifs surviennent surtout…", "En sommeil paradoxal (REM)", "En sommeil très léger uniquement", "Seulement en journée"], "mg": ["Ny nofy mazava indrindra dia mitranga amin'ny…", "Torimaso paradoxal (REM)", "Torimaso maivana be ihany", "Antoandro ihany"]}}]},
+{id:5,t:{fr:"Le karma",mg:"Ny karma"},d:{fr:"Actions, intentions et responsabilité.",mg:"Hetsika, fikasana ary andraikitra."},ls:[{"t": {"fr": "Comprendre le karma", "mg": "Fahatakarana ny karma"}, "p": {"fr": ["Karma signifie « action » en sanskrit. Dans l'hindouisme et le bouddhisme, les actions intentionnelles ont des conséquences, présentes ou futures. Le bouddhisme insiste sur l'intention (cetana) : ce n'est pas seulement l'acte, mais ce qui l'anime qui compte.", "Idées reçues : le karma n'est ni une punition divine ni un destin figé, et il ne justifie pas la souffrance d'autrui. Au quotidien, il invite à la responsabilité : chaque choix façonne des habitudes et des relations. Les traditions l'interprètent différemment et la science ne le démontre pas."], "mg": ["Ny karma dia midika hoe « hetsika » amin'ny sanskrit. Ao amin'ny hindoisma sy ny bodisma, ny hetsika natao an-tsitrapo dia manana vokany, ankehitriny na amin'ny hoavy. Ny bodisma dia manantitrantitra ny fikasana (cetana): tsy ny hetsika ihany fa ny mamporisika azy no zava-dehibe.", "Hevitra diso: tsy sazy avy amin'Andriamanitra ny karma ary tsy vintana tsy azo ovaina, ary tsy mamarina ny fijalian'ny hafa. Amin'ny fiainana andavanandro dia miantso andraikitra izy: ny safidy tsirairay dia mamolavola fahazarana sy fifandraisana. Samy mamaritra azy ny fomban-drazana, ary tsy voaporofon'ny siansa."]}, "ex": {"fr": "Aujourd'hui, avant chaque décision importante, demandez-vous : quelle est mon intention ?", "mg": "Anio, alohan'ny fanapahan-kevitra lehibe rehetra, manontania ny tenanao hoe: inona ny fikasako?"}, "s": {"fr": "Le karma désigne des actions et des intentions qui ont des conséquences ; ce n'est ni une punition ni un destin figé.", "mg": "Ny karma dia hetsika sy fikasana mitondra vokany; tsy sazy na vintana tsy azo ovaina."}, "q": {"fr": ["Dans le bouddhisme, ce qui compte surtout dans une action est…", "L'intention", "Le hasard", "Le regard des autres"], "mg": ["Ao amin'ny bodisma, ny zava-dehibe indrindra amin'ny hetsika dia ny…", "Fikasana", "Vintana", "Fijerin'ny hafa"]}}]},
+{id:6,t:{fr:"La réincarnation",mg:"Ny fiterahana indray"},d:{fr:"Samsara, traditions, limites de la recherche.",mg:"Samsara, fomban-drazana, fetran'ny fikarohana."},ls:[{"t": {"fr": "Réincarnation et samsara", "mg": "Fiterahana indray sy samsara"}, "p": {"fr": ["La réincarnation est la croyance qu'un être renaît après la mort. Dans l'hindouisme et le bouddhisme, le cycle des naissances et des morts s'appelle samsara ; le karma en oriente le cours et la libération (moksha, nirvana) y met fin. Elle diffère de la résurrection, un retour à la vie unique selon d'autres traditions.", "Des chercheurs, comme Ian Stevenson, ont étudié des récits d'enfants disant se souvenir de vies passées. Ces travaux sont très discutés : ils ne constituent pas une preuve scientifique reconnue, et ces souvenirs peuvent s'expliquer par la mémoire, la suggestion ou la culture. La réincarnation reste une croyance."], "mg": ["Ny fiterahana indray (réincarnation) dia finoana fa miteraka indray ny olona aorian'ny fahafatesana. Ao amin'ny hindoisma sy ny bodisma, ny tsingerin'ny fahaterahana sy fahafatesana dia samsara, ary ny karma no mitarika azy; ny fanafahana (moksha, nirvana) no mampitsahatra azy. Tsy mitovy amin'ny fitsanganana amin'ny maty (résurrection) izay mitranga indray mandeha ao amin'ny fomban-drazana hafa.", "Mpikaroka toa an'i Ian Stevenson dia nandalina tantaran'ny ankizy nilaza fa mahatsiaro fiainana taloha. Be ny adihevitra momba izany: tsy porofo ara-tsiansa raisina izany, ary azo hazavaina amin'ny fitadidiana, ny soso-kevitra na ny kolontsaina ireo fahatsiarovana. Finoana ny fiterahana indray."]}, "ex": {"fr": "Écrivez en quelques lignes ce que la notion de « cycle » évoque pour vous, sans chercher à trancher.", "mg": "Soraty amin'ny andalana vitsy izay entin'ny hevitra « tsingerina » aminao, tsy mitady hanapaka."}, "s": {"fr": "Samsara et karma sont des notions centrales des traditions indiennes ; c'est une croyance, non un fait démontré.", "mg": "Ny samsara sy ny karma dia hevitra lehibe amin'ny fomban-drazana indiana, ary finoana, tsy zava-misy voaporofo."}, "q": {"fr": ["Le cycle des naissances et des morts s'appelle…", "Samsara", "Moksha", "Hermétisme"], "mg": ["Ny tsingerin'ny fahaterahana sy fahafatesana dia atao hoe…", "Samsara", "Moksha", "Hermétisme"]}}]},
+{id:7,t:{fr:"Chakras et énergie",mg:"Chakra sy angovo"},d:{fr:"Les sept chakras traditionnels.",mg:"Ireo chakra fito nentim-paharazana."},ls:[{"t": {"fr": "Les sept chakras", "mg": "Ireo chakra fito"}, "p": {"fr": ["Les chakras (« roues » en sanskrit) sont décrits dans des traditions indiennes comme des centres d'énergie symboliques le long de la colonne : Muladhara (racine, rouge), Svadhisthana (sacré, orange), Manipura (plexus solaire, jaune), Anahata (cœur, vert), Vishuddha (gorge, bleu), Ajna (troisième œil, indigo) et Sahasrara (couronne, violet). Les couleurs sont une convention moderne.", "Chaque chakra est associé à des thèmes (sécurité, créativité, confiance, amour, expression, intuition, spiritualité) et à des méditations de concentration. Aucune structure physique correspondante n'a été démontrée : c'est un langage symbolique pour la pratique, non un fait médical."], "mg": ["Ny chakra (« kodiarana » amin'ny sanskrit) dia faritana ao amin'ny fomban-drazana indiana ho foibe angovo mariky ny hazondamosina: Muladhara (fototra, mena), Svadhisthana (sakral, voasary), Manipura (plexus solaire, mavo), Anahata (fo, maitso), Vishuddha (tenda, manga), Ajna (maso fahatelo, indigo) ary Sahasrara (satro-boninahitra, volomparasy). Fanaon'ny maoderina ny loko.", "Mifandray amin'ny lohahevitra (fiarovana, famoronana, fahatokisana, fitiavana, fanehoan-kevitra, intuition, fanahy) sy fisaintsainana fifantohana ny chakra tsirairay. Tsy misy rafitra ara-batana voaporofo: fiteny mariky ho an'ny fampiharana izy, fa tsy zava-misy ara-pitsaboana."]}, "ex": {"fr": "Asseyez-vous 5 minutes, portez l'attention sur la base de la colonne, puis remontez lentement jusqu'au sommet de la tête, une respiration par zone.", "mg": "Mipetraha 5 minitra, ampifantohy ny saina amin'ny fototry ny hazondamosina, avy eo miakara moramora hatrany an-dohany, fofonaina iray isaky ny faritra."}, "s": {"fr": "Les chakras sont un langage symbolique en sept centres ; ils ne sont pas démontrés médicalement.", "mg": "Ny chakra dia fiteny mariky amin'ny foibe fito; tsy voaporofo ara-pitsaboana."}, "q": {"fr": ["Le chakra du cœur se nomme…", "Anahata", "Muladhara", "Ajna"], "mg": ["Ny chakra fo dia atao hoe…", "Anahata", "Muladhara", "Ajna"]}}]},
+{id:8,t:{fr:"Conscience et subconscient",mg:"Fieritreretana sy subconscient"},d:{fr:"Psychologie, philosophie et spiritualité.",mg:"Psikolojia, filozofia ary fiainana ara-panahy."},ls:[{"t": {"fr": "Conscience, subconscient et habitudes", "mg": "Fieritreretana, subconscient ary fahazarana"}, "p": {"fr": ["En psychologie, une grande part de nos réactions se produit sans attention volontaire : habitudes, réflexes émotionnels, souvenirs implicites. Freud puis Jung ont parlé d'inconscient ; la psychologie actuelle parle plutôt de processus automatiques. Les mots « subconscient » et « inconscient » ne sont pas toujours employés de la même façon.", "Trois approches : psychologique (fonctionnement mental), philosophique (nature de la conscience) et spirituelle (éveil, intériorité). La visualisation et l'autosuggestion peuvent soutenir motivation et calme, mais elles ne « reprogramment » pas l'esprit par magie : la répétition et l'action comptent."], "mg": ["Amin'ny psikolojia, ampahany lehibe amin'ny fihetsika no mitranga tsy misy fiheverana an-tsitrapo: fahazarana, fihetseham-po automatique, fahatsiarovana tsy mivantana. Freud sy Jung dia niresaka momba ny inconscient; ny psikolojia ankehitriny kosa miresaka momba ny dingana automatique. Tsy mitovy foana ny fampiasana ny teny « subconscient » sy « inconscient ».", "Fomba telo: psikolojika (fiasan'ny saina), filozofika (toetran'ny fieritreretana) ary ara-panahy (éveil, anatiny). Ny sary an-tsaina sy ny autosuggestion dia afaka manampy amin'ny fahatanjahan-tsaina sy fitoniana, nefa tsy « manova ny saina » amim-pahagagana: ny famerimberenana sy ny hetsika no zava-dehibe."]}, "ex": {"fr": "Choisissez une petite habitude, repérez ce qui la déclenche (heure, émotion, lieu) et notez-le pendant 3 jours.", "mg": "Misafidiya fahazarana kely, tadiavo izay mamoha azy (ora, fihetseham-po, toerana) ary soraty mandritra ny 3 andro."}, "s": {"fr": "Une grande part de notre esprit fonctionne automatiquement ; les habitudes se changent par la répétition.", "mg": "Ny ampahany betsaka amin'ny saina dia mandeha automatique; ny fahazarana dia azo ovaina amin'ny famerimberenana."}, "q": {"fr": ["Visualisation et autosuggestion servent surtout à…", "Soutenir motivation et calme, avec la pratique", "Modifier la réalité à distance", "Remplacer tout traitement médical"], "mg": ["Ny sary an-tsaina sy ny autosuggestion dia mahasoa indrindra amin'ny…", "Fanohanana ny fahatanjahan-tsaina sy ny fitoniana, miaraka amin'ny fanaovana", "Fanovana ny zava-misy lavitra", "Fanoloana ny fitsaboana rehetra"]}}]},
+{id:9,t:{fr:"La métaphysique",mg:"Ny métaphysique"},d:{fr:"L'être, le temps, l'âme, le libre arbitre.",mg:"Ny maha-izy, ny fotoana, ny fanahy, ny safidy malalaka."},ls:[{"t": {"fr": "Qu'est-ce que la métaphysique ?", "mg": "Inona no atao hoe métaphysique?"}, "p": {"fr": ["La métaphysique est la branche de la philosophie qui s'interroge sur ce qui existe et sur sa nature : l'être, le temps, l'espace, la causalité, l'âme et l'esprit, le libre arbitre. Le mot vient des écrits d'Aristote classés « après la physique ».", "Platon distinguait le monde sensible du monde des Idées ; Aristote cherchait les causes de l'être ; Descartes séparait esprit et matière ; l'Orient propose d'autres voies (Vedanta, bouddhisme). Les traditions hermétiques relèvent de l'ésotérisme. Ce sont des réponses différentes, non des faits démontrés."], "mg": ["Ny métaphysique dia sampana amin'ny filozofia izay mamantatra ny zavatra misy sy ny toetrany: ny maha-izy, ny fotoana, ny habaka, ny antony, ny fanahy sy ny saina, ny safidy malalaka. Avy amin'ny sora-pitenin'i Aristote napetraka « aorian'ny fizika » ny teny.", "Nanavaka ny tontolo hita maso sy ny tontolon'ny Hevitra i Platon; Aristote nikaroka ny antony nahatonga ny zavatra; Descartes nanavaka ny saina sy ny akora; ny Atsinanana kosa manolotra lalana hafa (Vedanta, bodisma). Ny fomban-drazana hermétique dia ao anatin'ny ésotérisme. Valiny samihafa ireo, tsy zava-misy voaporofo."]}, "ex": {"fr": "Choisissez une question (« le temps existe-t-il en dehors de nous ? ») et écrivez deux arguments pour et deux contre.", "mg": "Misafidiya fanontaniana iray (« misy ve ny fotoana ivelan'ny tenantsika? ») ary soraty tohan-kevitra roa ho azy sy roa manohitra."}, "s": {"fr": "La métaphysique explore la nature de l'existence par le raisonnement, non par l'expérimentation.", "mg": "Ny métaphysique dia mamantatra ny fototry ny zavatra misy amin'ny alalan'ny fanaovana hevitra, fa tsy amin'ny fanandramana."}, "q": {"fr": ["La métaphysique s'interroge sur…", "La nature de l'être, du temps et de la causalité", "Uniquement la chimie", "Les prévisions économiques"], "mg": ["Ny métaphysique dia mandinika ny…", "Toetran'ny maha-izy, ny fotoana ary ny antony", "Simia ihany", "Faminaniana ara-toe-karena"]}}]},
+{id:10,t:{fr:"Autres savoirs spirituels",mg:"Fahalalana ara-panahy hafa"},d:{fr:"Stoïcisme, bouddhisme, taoïsme, hermétisme…",mg:"Stoisisma, bodisma, taoisma, hermétisme…"},ls:[{"t": {"fr": "Stoïcisme, gratitude et loi de l'attraction", "mg": "Stoisisma, fisaorana ary lalàn'ny fanintonana"}, "p": {"fr": ["Le stoïcisme (Épictète, Marc Aurèle) enseigne à distinguer ce qui dépend de nous (jugements, actions) de ce qui n'en dépend pas. La gratitude et le détachement prolongent cette sagesse : apprécier sans s'accrocher. Bouddhisme, hindouisme, taoïsme et hermétisme proposent d'autres voies à explorer.", "La « loi de l'attraction » affirme que penser positivement attire des événements positifs ; aucune preuve scientifique ne l'étaye. La visualisation peut soutenir la motivation, mais ne remplace ni l'action ni les circonstances. Les synchronicités (Jung) sont des coïncidences chargées de sens pour la personne, non la preuve d'une loi."], "mg": ["Ny stoisisma (Epictète, Marc Aurèle) dia mampianatra manavaka izay miankina amintsika (fitsarana, hetsika) amin'izay tsy miankina aminy. Ny fisaorana sy ny tsy fifikirana dia manitatra izany fahendrena izany: mankasitraka tsy mifikitra. Ny bodisma, hindoisma, taoisma ary hermétisme dia manolotra lalana hafa azo hodinihina.", "Ny « lalàn'ny fanintonana » dia milaza fa ny eritreritra tsara dia manintona zava-nitranga tsara; tsy misy porofo ara-tsiansa manohana izany. Ny sary an-tsaina dia afaka manohana ny fahatanjahan-tsaina, nefa tsy misolo ny hetsika na ny toe-javatra. Ny synchronicité (Jung) dia fiaraha-mitranga misy dikany ho an'ny olona, fa tsy porofon'ny lalàna."]}, "ex": {"fr": "Écrivez chaque soir trois choses dont vous êtes reconnaissant, et une chose qui ne dépend pas de vous.", "mg": "Isan'alina, soraty zavatra telo ankasitrahanao sy zavatra iray tsy miankina aminao."}, "s": {"fr": "Le stoïcisme et la gratitude sont des sagesses pratiques ; la loi de l'attraction n'est pas démontrée.", "mg": "Ny stoisisma sy ny fisaorana dia fahendrena azo ampiharina; ny lalàn'ny fanintonana kosa tsy voaporofo."}, "q": {"fr": ["Pour les stoïciens, on doit se concentrer sur…", "Ce qui dépend de nous", "Ce que les autres pensent", "Le hasard"], "mg": ["Ho an'ny stoisiana, tokony hifantoka amin'ny…", "Izay miankina amintsika", "Izay eritreretin'ny hafa", "Ny vintana"]}}]}
+];
+const totalL=MODS.reduce((a,m)=>a+(m.ls?m.ls.length:0),0);
+const lid=(m,i)=>m+"-"+i;
+const mod=id=>MODS.find(x=>x.id===id);
+const ICON={
+ home:'<path d="M3 11l9-8 9 8v10H3z"/>',courses:'<path d="M4 5h7a3 3 0 013 3v12a2 2 0 00-2-2H4zM20 5h-7"/><path d="M20 5v13h-6"/>',
+ meditate:'<circle cx="12" cy="6" r="2.5"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6M8 14l-3 3M16 14l3 3"/>',journal:'<path d="M5 4h12a2 2 0 012 2v14H7a2 2 0 01-2-2zM9 8h6M9 12h6"/>',about:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'};
+
+const GEO='<svg viewBox="-100 -100 200 200" fill="none" stroke="var(--ac)" stroke-width=".8"><circle r="96"/><circle r="70" stroke-opacity=".6"/><polygon points="0,-90 78,45 -78,45" stroke-opacity=".8"/><polygon points="0,90 78,-45 -78,-45" stroke-opacity=".8"/><circle r="30" stroke-opacity=".4"/></svg>';
+
+function pct(){return totalL?Math.round(S.done.length/totalL*100):0}
+function bar(p){return '<div class="bar"><i style="width:'+p+'%"></i></div>'}
+
+const views={
+ home(){
+  const q=QUOTES[Math.floor(Date.now()/864e5)%QUOTES.length];
+  return `<section class="hero"><div class="geo">${GEO}<img src="logo.png" alt="" onerror="this.style.display='none'"></div>
+   <h1>Spiritualité &amp; Métaphysique</h1><p>${t(U.tag)}</p><div class="by">${t(U.by)} Rantoniaina Menjanahary</div>
+   <div class="row"><button class="btn" data-a="start">${t(U.start)}</button><button class="btn g" data-a="go" data-v="courses">${t(U.explore)}</button><button class="btn g" data-a="go" data-v="meditate">${t(U.med)}</button></div></section>
+   <div class="card"><h3>${t(U.prog)}</h3><div class="mu">${S.done.length}/${totalL} ${t(U.lessons)} · ${S.sess.length} ${t(U.sessions)}</div>${bar(pct())}</div>
+   <div class="card"><div class="mu">${t(U.qd)}</div><p class="q">${t(q)}</p></div>`;
+ },
+ courses(){
+  return `<h2 class="pg">${t(U.nav.courses)}</h2>`+MODS.map(m=>{
+   const n=m.ls?m.ls.length:0,d=m.ls?m.ls.filter((_,i)=>S.done.includes(lid(m.id,i))).length:0;
+   return `<button class="card mod" data-a="mod" data-v="${m.id}"><span class="n">${m.id}</span><span style="flex:1"><h3>${t(m.t)}</h3><span class="mu">${t(m.d)}</span><br>${n?`<span class="tag">${d}/${n} ${t(U.avail)}</span>${bar(d/n*100)}`:`<span class="tag">${t(U.soon)}</span>`}</span></button>`}).join("");
+ },
+ mod(){
+  const m=mod(V.mod);
+  return `<button class="back" data-a="go" data-v="courses">${t(U.back)}</button><h2 class="pg">${t(m.t)}</h2><p class="mu">${t(m.d)}</p>`+
+   (m.ls?m.ls.map((l,i)=>`<button class="card mod" data-a="les" data-v="${i}"><span class="n">${i+1}</span><span style="flex:1"><h3>${t(l.t)}</h3>${S.done.includes(lid(m.id,i))?'<span class="tag">✓</span>':''}</span></button>`).join(""):`<div class="card mu">${t(U.soon)}</div>`);
+ },
+ lesson(){
+  const m=mod(V.mod),l=m.ls[V.les],id=lid(m.id,V.les),qq=t(l.q),a=Q[id],isF=S.fav.includes(id);
+  return `<button class="back" data-a="mod" data-v="${m.id}">${t(U.back)}</button><article class="lesson"><div class="mu">${t(m.t)}</div><h2>${t(l.t)}</h2>`+
+   t(l.p).map(x=>`<p>${esc(x)}</p>`).join("")+
+   `<div class="ex"><b>${t(U.ex)}</b><p>${esc(t(l.ex))}</p></div><div class="card"><b>${t(U.sum)}</b><p>${esc(t(l.s))}</p></div>
+   <button class="btn g" data-a="fav" data-v="${id}">${isF?t(U.faved):t(U.fav)}</button>
+   <div class="card"><b>${t(U.quiz)}</b><p>${esc(qq[0])}</p>`+
+   qq.slice(1).map((o,i)=>`<button class="opt ${a==null?'':i===0?'ok':a===i?'ko':''}" data-a="ans" data-v="${i}">${esc(o)}</button>`).join("")+
+   (a==null?'':`<p class="${a===0?'':'mu'}">${a===0?t(U.right):t(U.wrong)}</p>`)+`</div></article>`;
+ },
+ meditate(){
+  return `<h2 class="pg">${t(U.medt)}</h2><p class="mu">${t(U.medh)}</p><div class="tm"><div class="ring ${T.run?'run':''}"><b id="tm">${fmt(T.left)}</b></div>
+   <div>${[5,10,20].map(n=>`<button class="chip ${T.len===n*60?'on':''}" data-a="len" data-v="${n}">${n} ${t(U.min)}</button>`).join("")}<button class="chip ${T.snd?'on':''}" data-a="snd">♪ ${t(U.snd)}</button></div>
+   <div class="row"><button class="btn" data-a="run">${T.run?t(U.pause):t(U.go)}</button><button class="btn g" data-a="rst">${t(U.reset)}</button></div>
+   <div class="mu">${S.sess.length} ${t(U.sessions)}</div></div>`;
+ },
+ journal(){
+  const favs=S.fav.map(id=>{const[a,b]=id.split("-").map(Number);const m=mod(a);return m&&m.ls&&m.ls[b]?`<button class="opt" data-a="open" data-v="${id}">${esc(t(m.ls[b].t))}</button>`:""}).join("");
+  return `<h2 class="pg">${t(U.dj)}</h2><p class="mu">${t(U.djh)}</p><textarea id="dr" placeholder="${esc(t(U.ph))}"></textarea><div class="row" style="justify-content:flex-start"><button class="btn" data-a="dream">${t(U.add)}</button></div>`+
+   S.dreams.map((d,i)=>`<div class="card"><button class="x" data-a="deld" data-v="${i}" aria-label="×">×</button><div class="mu">${esc(d.d)}</div><p>${esc(d.x)}</p></div>`).join("")+
+   `<h3 style="margin-top:24px">${t(U.favs)}</h3>${favs||`<p class="mu">${t(U.none)}</p>`}`;
+ },
+ about(){
+  return `<h2 class="pg">${t(U.abt)}</h2><div class="card" style="text-align:center"><div class="geo" style="width:150px;height:150px">${GEO}<img src="logo.png" alt="" style="inset:28px;width:94px;height:94px" onerror="this.style.display='none'"></div>
+   <h3 style="font-size:1.6rem">Rantoniaina Menjanahary</h3><p class="by">${t(U.role)}</p></div><div class="card"><p>${t(U.abt2)}</p></div>
+   <div class="card"><p class="mu">${t(U.note)}</p></div><p class="mu" style="text-align:center">${t(U.cred)}</p>
+   <div class="row"><button class="btn g" data-a="wipe">${t(U.rst)}</button></div>`;
+ }
+};
+
+/* Méditation */
+const T={len:600,left:600,run:false,id:null,snd:false,ctx:null,src:null};
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+function noise(on){
+ try{
+  if(on){T.ctx=T.ctx||new (window.AudioContext||window.webkitAudioContext)();
+   const c=T.ctx,b=c.createBuffer(1,c.sampleRate*4,c.sampleRate),d=b.getChannelData(0);let l=0;
+   for(let i=0;i<d.length;i++){l=(l+.02*(Math.random()*2-1))/1.02;d[i]=l*3.5}
+   const s=c.createBufferSource();s.buffer=b;s.loop=true;const g=c.createGain();g.gain.value=.35;const f=c.createBiquadFilter();f.type="lowpass";f.frequency.value=500;
+   s.connect(f);f.connect(g);g.connect(c.destination);s.start();T.src=s;
+  }else if(T.src){T.src.stop();T.src=null}
+ }catch(e){}
+}
+function chime(){try{const c=T.ctx||new (window.AudioContext||window.webkitAudioContext)();T.ctx=c;const o=c.createOscillator(),g=c.createGain();o.frequency.value=528;g.gain.setValueAtTime(.3,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+3);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+3)}catch(e){}}
+function tick(){
+ T.left--;const e=$("#tm");if(e)e.textContent=fmt(Math.max(T.left,0));
+ if(T.left<=0){clearInterval(T.id);T.run=false;T.left=T.len;S.sess.push(new Date().toISOString());save();noise(false);T.snd=T.snd;chime();if(V.view==="meditate")render()}
+}
+
+/* Actions */
+const A={
+ go(v){V.view=v},
+ start(){for(const m of MODS){if(!m.ls)continue;for(let i=0;i<m.ls.length;i++){if(!S.done.includes(lid(m.id,i))){V.mod=m.id;V.les=i;V.view="lesson";return}}}V.view="courses"},
+ mod(v){V.mod=+v;V.view="mod"},
+ les(v){V.les=+v;V.view="lesson"},
+ open(v){const[a,b]=v.split("-").map(Number);V.mod=a;V.les=b;V.view="lesson"},
+ fav(v){const i=S.fav.indexOf(v);i<0?S.fav.push(v):S.fav.splice(i,1);save()},
+ ans(v){const id=lid(V.mod,V.les);if(Q[id]!=null&&Q[id]===0)return;Q[id]=+v;if(+v===0&&!S.done.includes(id)){S.done.push(id);save()}},
+ lang(){S.lang=S.lang==="fr"?"mg":"fr";save()},
+ theme(){S.theme=S.theme==="dark"?"light":"dark";save()},
+ len(v){if(T.run)return;T.len=v*60;T.left=T.len},
+ snd(){T.snd=!T.snd;if(T.run)noise(T.snd)},
+ run(){if(T.run){clearInterval(T.id);T.run=false;noise(false)}else{T.run=true;T.id=setInterval(tick,1000);if(T.snd)noise(true)}},
+ rst(){clearInterval(T.id);T.run=false;T.left=T.len;noise(false)},
+ dream(){const x=($("#dr").value||"").trim();if(!x)return;S.dreams.unshift({d:new Date().toLocaleDateString(S.lang==="fr"?"fr-FR":"fr-FR"),x});save()},
+ deld(v){S.dreams.splice(+v,1);save()},
+ wipe(){if(window.confirm(S.lang==="fr"?"Effacer toute la progression et les journaux ?":"Hofafana ve ny fandrosoana sy ny gazety rehetra?")){S=Object.assign({},D,{lang:S.lang,theme:S.theme});Q={};save()}}
+};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;A[b.dataset.a](b.dataset.v);render();window.scrollTo(0,0)});
+
+function render(){
+ document.documentElement.dataset.theme=S.theme;document.documentElement.lang=S.lang==="fr"?"fr":"mg";
+ $("#lb").textContent=S.lang==="fr"?"MG":"FR";$("#tb").textContent=S.theme==="dark"?"☀":"☾";
+ const tabs=["home","courses","meditate","journal","about"],cur=V.view==="mod"||V.view==="lesson"?"courses":V.view;
+ $("#nv").innerHTML=tabs.map(k=>`<button class="${k===cur?'on':''}" data-a="go" data-v="${k}"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${t(U.nav[k])}</button>`).join("");
+ $("#m").innerHTML=views[V.view]();
+}
+render();
+</script>
+</body>
+</html>
